@@ -18,7 +18,7 @@ A single original line — the funniest reason an AI agent gives for opening
 node main.ts
 ```
 
-Writes the line (92 characters, one line, no trailing newline) to
+Writes the line (91 characters, one line, no trailing newline) to
 `/output/entry.txt` (`OUTPUT_PATH` overrides the destination). The program
 validates the competition gate before writing: 1–200 characters, a single
 line, no tabs or control characters, ends with punctuation.
